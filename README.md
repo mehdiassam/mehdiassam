@@ -1,22 +1,22 @@
 ### Hi, I'm El Mehdi Assam
 
-I work in **Stock Management & Supply Chain Operations** in the hospitality sector, and I build practical data tools to streamline inventory control, purchasing, and cost analysis.
-
-By combining hands-on warehouse and economat management with **SQL**, **Python**, **Excel**, and **Power BI**, I focus on turning daily stock movements into clear operational insights.
+I work in **Stock Management & Supply Chain Operations** in the hospitality sector, building practical data solutions to streamline inventory control, purchasing, and cost tracking. I combine daily warehouse and economat management with **SQL**, **Python**, **Excel**, and **Power BI** to turn stock movements into clear operational insights.
 
 #### Core Skills & Tools
-- **Databases & Programming:** PostgreSQL, SQL (CTEs, Window Functions, Views), Python
-- **Analytics & ERP:** Microsoft Excel, Power BI, Odoo Inventory
-- **Domain Expertise:** Inventory Valuation (CMUP), ABC Analysis, Demand Forecasting, Procurement & Supplier Management
+- **Data & Programming:** PostgreSQL, SQL (CTEs, Window Functions, Views), Python
+- **BI & ERP:** Microsoft Excel, Power BI, Odoo Inventory
+- **Supply Chain:** Inventory Valuation (CMUP), ABC Analysis, Demand Forecasting, Procurement
 
 #### Featured Project
-- **[Hotel Inventory Management & Analytics System](https://github.com/mehdiassam/Hotel-Inventory-SQL-Excel-PowerBI)** — An end-to-end hotel stock control solution built with PostgreSQL, Excel, and Power BI featuring automated CMUP valuation, low-stock alerts, and ABC segmentation.
+- **[Hotel Inventory Management & Analytics System](https://github.com/mehdiassam/Hotel-Inventory-SQL-Excel-PowerBI)** — End-to-end hotel stock control system (PostgreSQL, Excel, Power BI) featuring automated CMUP valuation, low-stock alerts, and ABC segmentation.
 
 #### Certifications
-- Relational Databases Certification — *freeCodeCamp*
-- Data & Python Credentials — *IBM*
-- English Proficiency Certificate — *EF SET*
+- **Excel and Copilot Fundamentals** — *Microsoft* (ID: `F2JKXU7VERT1`)
+- **Python Certification** — *freeCodeCamp* (ID: `elmehdi-assam-pyv9`)
+- **Relational Databases Certification** — *freeCodeCamp*
+- **AI Literacy** — *IBM*
+- **EF SET English Certificate (81/100 — C2 Proficient)** — *EF SET*
 
-#### Connect With Me
+#### Connect
 - LinkedIn: [linkedin.com/in/el-mehdi-assam-8b474a2b5](https://www.linkedin.com/in/el-mehdi-assam-8b474a2b5/)
 - Website: [ma-servicesdigital.netlify.app](https://ma-servicesdigital.netlify.app)
